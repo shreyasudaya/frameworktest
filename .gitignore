@@ -1,0 +1,4 @@
+.godot/
+*.log
+rig_probe.gd
+rig_probe.gd.uid

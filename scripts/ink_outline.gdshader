@@ -1,0 +1,1 @@
+shader_type spatial; render_mode unshaded, cull_front, depth_draw_opaque, shadows_disabled; void vertex() { VERTEX += NORMAL * 0.023; } void fragment() { ALBEDO = vec3(0.055, 0.045, 0.085); }
